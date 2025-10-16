@@ -1,3 +1,5 @@
+# Entrar com 8 números e , para cada número, imprimir o logaritmo desse número na base 10.
+
 import math
 
 for i in range(8):
